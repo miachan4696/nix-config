@@ -1,0 +1,6 @@
+# 公開する Home Manager の設定だけを許可する。
+*
+!/.gitignore
+!/flake.nix
+!/flake.lock
+!/home.nix
